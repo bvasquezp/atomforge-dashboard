@@ -9,7 +9,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\candidate003_auto_followup\\benchmarks_same_protocol\\benchmark_sources\\Cu-BTC.cif",
+    "source_cif": "Cu-BTC.cif",
     "has_structure": true,
     "cif": "structures/Cu-BTC.cif",
     "unit_cif": "structures/Cu-BTC_unit.cif",
@@ -65,7 +65,7 @@
     "zeopp_nav_cm3_g": 0.0,
     "zeopp_void_frac": 0.4068,
     "zeopp_rho_gcm3": 0.879097,
-    "zeopp_output_dir": "E:\\AtomForge\\results\\_visual_dashboard_zeopp",
+    "zeopp_output_dir": "_visual_dashboard_zeopp",
     "zeopp_error": ""
   },
   {
@@ -78,7 +78,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\candidate003_auto_followup\\benchmarks_same_protocol\\benchmark_sources\\UIO-66.cif",
+    "source_cif": "UIO-66.cif",
     "has_structure": true,
     "cif": "structures/UiO-66.cif",
     "unit_cif": "structures/UiO-66_unit.cif",
@@ -134,7 +134,7 @@
     "zeopp_nav_cm3_g": 0.0,
     "zeopp_void_frac": 0.1848,
     "zeopp_rho_gcm3": 1.21909,
-    "zeopp_output_dir": "E:\\AtomForge\\results\\_visual_dashboard_zeopp",
+    "zeopp_output_dir": "_visual_dashboard_zeopp",
     "zeopp_error": ""
   },
   {
@@ -147,7 +147,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\candidate003_auto_followup\\benchmarks_same_protocol\\benchmark_sources\\MgMOF-74.cif",
+    "source_cif": "MgMOF-74.cif",
     "has_structure": true,
     "cif": "structures/MgMOF-74.cif",
     "unit_cif": "structures/MgMOF-74_unit.cif",
@@ -203,7 +203,7 @@
     "zeopp_nav_cm3_g": 0.0,
     "zeopp_void_frac": 0.3906,
     "zeopp_rho_gcm3": 0.883247,
-    "zeopp_output_dir": "E:\\AtomForge\\results\\_visual_dashboard_zeopp",
+    "zeopp_output_dir": "_visual_dashboard_zeopp",
     "zeopp_error": ""
   },
   {
@@ -216,7 +216,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\colab_l2_generation_silent_robust_v3\\_debug_corrected_pacmof_q100\\benchmark_sources\\MOF-177.cif",
+    "source_cif": "MOF-177.cif",
     "has_structure": false,
     "cif": "",
     "unit_cif": "",
@@ -247,7 +247,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\paso5_benchmarks_source_q100_missing\\benchmark_sources\\ZnMOF-74.cif",
+    "source_cif": "ZnMOF-74.cif",
     "has_structure": true,
     "cif": "structures/ZnMOF-74.cif",
     "unit_cif": "structures/ZnMOF-74_unit.cif",
@@ -303,7 +303,7 @@
     "zeopp_nav_cm3_g": 0.0,
     "zeopp_void_frac": 0.3946,
     "zeopp_rho_gcm3": 1.17859,
-    "zeopp_output_dir": "E:\\AtomForge\\results\\_visual_dashboard_zeopp",
+    "zeopp_output_dir": "_visual_dashboard_zeopp",
     "zeopp_error": ""
   },
   {
@@ -316,7 +316,7 @@
     "q050": null,
     "ret_q075": null,
     "ret_q050": null,
-    "source_cif": "E:\\AtomForge\\results\\paso5_benchmarks_source_q100_missing\\benchmark_sources\\IRMOF-1.cif",
+    "source_cif": "IRMOF-1.cif",
     "has_structure": true,
     "cif": "structures/IRMOF-1.cif",
     "unit_cif": "structures/IRMOF-1_unit.cif",
@@ -372,7 +372,7 @@
     "zeopp_nav_cm3_g": 0.0,
     "zeopp_void_frac": 0.5432,
     "zeopp_rho_gcm3": 0.593339,
-    "zeopp_output_dir": "E:\\AtomForge\\results\\_visual_dashboard_zeopp",
+    "zeopp_output_dir": "_visual_dashboard_zeopp",
     "zeopp_error": ""
   }
 ]
